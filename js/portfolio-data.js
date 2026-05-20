@@ -65,7 +65,7 @@ const proyectosData = {
         titulo: "Vixel",
         resumen: "Plataforma descentralizada de juegos, torneos y streaming en Blockchain Vara.",
         descripcion: "Plataforma descentralizada revolucionaria que combina juegos, torneos competitivos y streaming en vivo, todo impulsado por tecnología Blockchain en la red Vara. Este proyecto ganó el 1er lugar a nivel Nacional y 2do lugar Internacional en competencias de desarrollo blockchain.",
-        imagen: "./img/portafolio/web/vixel/vixel.webp",
+        imagen: "https://res.cloudinary.com/dahkwcslh/image/upload/f_auto,q_auto,w_920/v1779267413/Vixel_g4jul6.png",
         categoria: "web",
         tecnologias: ["Rust", "Blockchain", "Vara Network", "React", "Node.js", "WebSockets", "TypeScript", "Web3"],
         features: [
@@ -82,7 +82,7 @@ const proyectosData = {
         estado: null,
         placeholderClases: "",
         github: "https://github.com/JosephAntonyDev/Vixel-Torn",
-        demo: "#"
+        demo: "https://vixel-eight.vercel.app/"
     },
     vaultdoc: {
         nombre: "VaultDoc-VD",
