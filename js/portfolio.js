@@ -48,8 +48,12 @@ function generarCardHTML(key, proyecto) {
             <p>${proyecto.resumen}</p>
             <div class="proyecto-tecnologias">${techHTML}</div>
             <div class="proyecto-acciones">
-                <a href="${proyecto.github}" target="_blank" class="btn-proyecto">
-                    <i class="fa-brands fa-github"></i> GitHub
+                <a href="${proyecto.demoDisabled ? '#' : (proyecto.demo || proyecto.github)}" 
+                   ${proyecto.demoDisabled ? '' : 'target="_blank"'} 
+                   onclick="${proyecto.demoDisabled ? 'event.preventDefault(); return false;' : ''}"
+                   class="btn-proyecto ${proyecto.demoDisabled ? 'btn-disabled' : ''}"
+                   ${proyecto.demoDisabled && proyecto.demoHover ? `title="${proyecto.demoHover}"` : ''}>
+                    <i class="fa-solid fa-globe"></i> Live Demo
                 </a>
                 <button class="btn-proyecto btn-detalles" onclick="abrirModal('${key}')">
                     Detalles <i class="fa-solid fa-arrow-right"></i>
@@ -188,7 +192,30 @@ function abrirModal(proyectoId) {
     
     // Links
     document.getElementById('modal-github-link').href = proyecto.github;
-    document.getElementById('modal-demo-link').href = proyecto.demo;
+    const demoBtn = document.getElementById('modal-demo-link');
+    
+    if (proyecto.demoDisabled) {
+        demoBtn.href = '#';
+        demoBtn.removeAttribute('target');
+        demoBtn.classList.add('btn-disabled');
+        demoBtn.onclick = (e) => e.preventDefault();
+        if (proyecto.demoHover) {
+            demoBtn.title = proyecto.demoHover;
+        } else {
+            demoBtn.removeAttribute('title');
+        }
+        demoBtn.style.display = 'inline-flex';
+    } else if (proyecto.demo) {
+        demoBtn.href = proyecto.demo;
+        demoBtn.setAttribute('target', '_blank');
+        demoBtn.classList.remove('btn-disabled');
+        demoBtn.onclick = null;
+        demoBtn.removeAttribute('title');
+        demoBtn.style.display = 'inline-flex';
+    } else {
+        demoBtn.style.display = 'none';
+        demoBtn.onclick = null;
+    }
     
     // Tecnologías
     const techList = document.getElementById('modal-tech-list');

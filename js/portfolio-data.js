@@ -126,7 +126,9 @@ const proyectosData = {
         estado: null,
         placeholderClases: "",
         github: "https://github.com/AnabelenScript/VaultDoc-VD",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "Proyecto confidencial, sin posibilidad de demo"
     },
     geova: {
         nombre: "GEOVA",
@@ -162,7 +164,7 @@ const proyectosData = {
         estado: null,
         placeholderClases: "",
         github: "https://github.com/AnabelenScript/Geova_Frontend",
-        demo: "https://geova-frontend-tan.vercel.app/"
+        demo: "https://geova-frontend-two.vercel.app/"
     },
     frimeet: {
         nombre: "Frimeet",
@@ -190,9 +192,19 @@ const proyectosData = {
         titulo: "Reading Club",
         resumen: "Plataforma de libros y clubs de lectura para comunidades de lectores.",
         descripcion: "Plataforma social para amantes de la lectura donde pueden crear y unirse a clubs de lectura, compartir reseñas, organizar sesiones de discusión y descubrir nuevos libros basados en sus intereses.",
-        imagen: "https://res.cloudinary.com/dahkwcslh/image/upload/f_auto,q_auto,w_920/v1779220006/Reading_z0igqu.png",
+        imagen: "https://res.cloudinary.com/dahkwcslh/image/upload/f_auto,q_auto,w_920/v1779259382/Reading_1_xxxlo2.png",
         categoria: "web",
-        tecnologias: ["React", "Node.js", "MongoDB", "Socket.io", "Express", "JWT"],
+        galeria:[
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779259382/Reading_1_xxxlo2.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779259690/Reading_2_inob30.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779259690/Reading_3_ymtocf.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779259690/Reading_4_nohefb.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779259691/Reading_5_mn9np7.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779260377/Reading_6_ba2sge.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779260377/Reading_7_pwsyja.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779260378/Reading_8_twk0xj.png"
+        ],
+        tecnologias: ["Angular", "Node.js", "MongoDB", "Express", "JWT"],
         features: [
             "Creación de clubs de lectura",
             "Chat en tiempo real para discusiones",
@@ -225,7 +237,9 @@ const proyectosData = {
         estado: null,
         placeholderClases: "",
         github: "https://github.com/JosephAntonyDev",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "Proyecto aún sin demo público"
     },
     game2d: {
         nombre: "Videojuego 2D Educativo",
@@ -246,7 +260,9 @@ const proyectosData = {
         estado: null,
         placeholderClases: "",
         github: "https://github.com/JosephAntonyDev/Human_formation-Game",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "Proyecto confidencial, sin posibilidad de demo"
     },
     encriptador: {
         nombre: "Encriptador de Texto",
@@ -301,7 +317,9 @@ const proyectosData = {
         estado: null,
         placeholderClases: "proyecto-placeholder android-placeholder",
         github: "https://github.com/JosephAntonyDev/Splitmeet-API.git",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "App sin demo público disponible"
     },
     wirechef: {
         nombre: "WireChef API",
@@ -327,7 +345,9 @@ const proyectosData = {
         estado: null,
         placeholderClases: "proyecto-placeholder android-placeholder",
         github: "https://github.com/JosephAntonyDev/WireChef",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "App sin demo público disponible"
     },
     todosuper: {
         nombre: "TodoSuper",
@@ -352,6 +372,8 @@ const proyectosData = {
         estado: null,
         placeholderClases: "proyecto-placeholder android-placeholder",
         github: "https://github.com/JosephAntonyDev/Todo-Super-Android",
-        demo: "#"
+        demo: "#",
+        demoDisabled: true,
+        demoHover: "App sin demo público disponible"
     }
 };
