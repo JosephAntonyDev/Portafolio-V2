@@ -223,8 +223,14 @@ const proyectosData = {
         titulo: "AnimTop",
         resumen: "App web para visualizar diferentes tops de animes, estrenos y tendencias.",
         descripcion: "Aplicación web interactiva para explorar los mejores animes, estrenos de temporada y tendencias. Consume APIs externas para mostrar información actualizada con una interfaz moderna y atractiva.",
-        imagen: "./img/portafolio/web/AnimTop2.webp",
+        imagen: "https://res.cloudinary.com/dahkwcslh/image/upload/f_auto,q_auto,w_920/v1779615620/animtop_itg0s5.png",
         categoria: "web",
+        galeria: [
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779615620/animtop_itg0s5.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779615620/animtop3_nekpon.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779615620/animtop4_qmgx4o.png",
+            "https://res.cloudinary.com/dahkwcslh/image/upload/v1779615620/animtop2_ielxaq.png"
+        ],
         tecnologias: ["JavaScript", "API REST", "CSS3", "HTML5", "Fetch API", "Angular"],
         features: [
             "Top animes por popularidad y rating",
@@ -236,10 +242,8 @@ const proyectosData = {
         badges: [],
         estado: null,
         placeholderClases: "",
-        github: "https://github.com/JosephAntonyDev",
-        demo: "#",
-        demoDisabled: true,
-        demoHover: "Proyecto aún sin demo público"
+        github: "https://github.com/JosephAntonyDev/Landing-Page",
+        demo: "https://animtop.vercel.app/",
     },
     game2d: {
         nombre: "Videojuego 2D Educativo",
