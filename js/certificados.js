@@ -31,9 +31,9 @@ const CATEGORIAS_CERT = {
 };
 
 const TABS_ORDER = [
-    { tab: 'todos',       label: 'Todos',       count: 28, icono: 'fa-solid fa-layer-group' },
+    { tab: 'todos',       label: 'Todos',       count: 29, icono: 'fa-solid fa-layer-group' },
     { tab: 'cloud',       label: 'Cloud',       count: 4,  icono: 'fa-solid fa-cloud' },
-    { tab: 'redes',       label: 'Redes',       count: 3,  icono: 'fa-solid fa-network-wired' },
+    { tab: 'redes',       label: 'Redes',       count: 4,  icono: 'fa-solid fa-network-wired' },
     { tab: 'desarrollo',  label: 'Desarrollo',  count: 11, icono: 'fa-solid fa-code' },
     { tab: 'profesional', label: 'Profesional', count: 10, icono: 'fa-solid fa-briefcase' }
 ];
@@ -72,7 +72,15 @@ const CERTIFICADOS = [
         credId: '30f622c6-485d-4e8f-b9e5-48c81bfea5c5',
         imagen: null
     },
-    // ── Cisco (3) ────────────────────────────────────────────────────────
+    // ── Cisco (4) ────────────────────────────────────────────────────────
+    {
+        id: 'cisco-cyber',
+        titulo: 'Introduction to Cybersecurity',
+        proveedor: 'cisco', categoria: 'redes',
+        fecha: 'may. 2026',
+        credId: 'e5527397-063b-45a0-bd96-bd465c7c65a7',
+        imagen: null
+    },
     {
         id: 'cisco-net',
         titulo: 'Networking Basics',
