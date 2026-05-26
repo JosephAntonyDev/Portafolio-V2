@@ -31,9 +31,9 @@ const CATEGORIAS_CERT = {
 };
 
 const TABS_ORDER = [
-    { tab: 'todos',       label: 'Todos',       count: 29, icono: 'fa-solid fa-layer-group' },
+    { tab: 'todos',       label: 'Todos',       count: 30, icono: 'fa-solid fa-layer-group' },
     { tab: 'cloud',       label: 'Cloud',       count: 4,  icono: 'fa-solid fa-cloud' },
-    { tab: 'redes',       label: 'Redes',       count: 4,  icono: 'fa-solid fa-network-wired' },
+    { tab: 'redes',       label: 'Redes',       count: 5,  icono: 'fa-solid fa-network-wired' },
     { tab: 'desarrollo',  label: 'Desarrollo',  count: 11, icono: 'fa-solid fa-code' },
     { tab: 'profesional', label: 'Profesional', count: 10, icono: 'fa-solid fa-briefcase' }
 ];
@@ -72,7 +72,15 @@ const CERTIFICADOS = [
         credId: '30f622c6-485d-4e8f-b9e5-48c81bfea5c5',
         imagen: null
     },
-    // ── Cisco (4) ────────────────────────────────────────────────────────
+    // ── Cisco (5) ────────────────────────────────────────────────────────
+    {
+        id: 'cisco-cyber-threat',
+        titulo: 'Cyber Threat Management',
+        proveedor: 'cisco', categoria: 'redes',
+        fecha: 'may. 2026',
+        credId: 'b721ddb8-ea2c-4eba-8c6b-44c473671b7c',
+        imagen: null
+    },
     {
         id: 'cisco-cyber',
         titulo: 'Introduction to Cybersecurity',
